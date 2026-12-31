@@ -1,6 +1,6 @@
 cask "meterluma" do
-  version "0.1.6"
-  sha256 "d99d315250853a24bbb8d4cb5cffed6255b5975aec1b6b124fa3d3931351ebc8"
+  version "0.1.7"
+  sha256 "0eb0363499759d8447abdf82ee0b902a7313f73b5267aa3fee3ee545e7ed2a06"
 
   url "https://downloads.meterluma.com/#{version}/MeterLuma_#{version}_universal.dmg"
   name "MeterLuma"
